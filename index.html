@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hw-8</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>АНКЕТА ДЛЯ ВІДВІДУВАЧІВ РЕСТОРАНУ</h1>
+    <fieldset>
+   <legend>контактна інформація</legend>
+             <label for="name">ім'я:</label>
+            <input type="text" id="name">
+             <label for="tel">номер:</label>
+            <input type="tel"placeholder="+380XXXXXXXXX"pattern="[+0-9]+">
+             <label for="email">email:</label>
+            <input type="email" placeholder="example@gmail.com">
+              <label for="date">дата відвідування:</label>
+            <input type="date">
+            </fieldset>
+    <fieldset>
+   <legend>персональна інформація</legend>
+            <label for="number">вік:</label>
+            <input type="number" min="1" max="99">
+             <label for="kitchen">улюблена кухня:</label>
+            <input type="text" id="kitchen">
+             <label for="menu">які іще страви ви б хотіли бачити в меню?</label>
+            <textarea id="menu"></textarea>
+            </fieldset>
+            <fieldset>
+            <legend>оцінка нашого закладу</legend>
+            <h3>чому ви обрали на заклад?</h3>
+            <input type="checkbox" name="1" id="why1">
+             <label for="why">поряд з місцем роботи</label>
+            <input type="checkbox" name="2" id="why2">
+             <label for="why2">Побачив рекламу</label>
+             <input type="checkbox" name="3" id="why3">
+             <label for="why3">Порадили друзі</label>
+              <input type="checkbox" name="4" id="why4">
+             <label for="why4">найкраще співвідношення ціни і якості</label>
+            <h3>чи будите ви рекомендувати наш заклад своїм знайомим?</h3>
+             <label for="yes">так</label>
+            <input type="radio" name="yes-or-no" id="yes">
+            <label for="no">ні</label>
+            <input type="radio" name="yes-or-no" id="no">
+        </fieldset>
+      <form> <input type="submit" value="Відправити"> </form>
+</body>
+</html>
